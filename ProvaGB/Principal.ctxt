@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=Principal
+comment0.text=\ \ \r\nthread\ sem\ lock.\r\nclass\ MinhaThread\ extends\ Thread{\r\n\ \ \ \ public\ void\ run(){\r\n\ \ \ \ \ \ \ \ for(int\ i\ \=\ 0;\ i\ <\ 300000;\ i++){\r\n\ \ \ \ \ \ \ \ \ \ \ \ Principal.contador++;\r\n\ \ \ \ \ \ \ \ \ \ \ \ System.out.println("Contador\:\ "\ +\ Principal.contador\ +\ "\\n");\r\n\ \ \ \ \ \ \ \ }\r\n\ \ \ \ }\r\n}\r\n
+comment1.params=
+comment1.target=void\ run()
+comment2.params=args
+comment2.target=void\ main(java.lang.String[])
+numComments=3
